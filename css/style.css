@@ -1,0 +1,253 @@
+body{
+	margin:0px;
+	padding: 0px;
+}
+.top{
+	height: 37px;
+	background-color: #DDDDDD;
+}
+.top_login_area p{
+	font-size: 13px;
+	padding-top: 7px;
+	color: #000000;
+}
+.top_login_area a{
+	text-decoration: none;
+	color: #FF6D28;
+	font-weight: bold;
+}
+.right-login a{
+	color: #000000;
+	text-decoration: none;
+	line-height: 35px;
+	font-size: 13px;
+	border-left: 1px solid gray;
+	border-right: 1px solid gray;
+	padding-right: 7px;
+	padding-left: 7px;
+}
+.right-login a:hover{
+	color: #FF6D28;
+}
+#log_icon{
+	display: none;
+}
+#down{
+	display: none;
+}
+@media(max-width: 600px){
+	.top_login_area{
+		display: none;
+	}
+	#user{
+		display: none;
+	}
+	#log_icon{
+	display: inline-block;
+}
+	#down{
+		display: inline-block;
+	}
+	#login{
+		text-align: center;
+		margin: auto;
+	}
+	.right-logo-area{
+		display: none;
+	}
+
+}
+.logo-area{
+	height: 135px;
+	box-shadow: rgba(0, 0, 0, 0.05) 0px 1px 2px 0px;
+	
+}
+.logo-img img{
+	margin-top: 35px;
+}
+#serch{
+	float: right;
+	margin-top: -28px;
+	padding-right: 20px;
+	color: #DDDDDD;
+}
+.search-area input[type="text"]{
+	margin-top: 45px;
+}
+.right-logo-area i{
+	font-size: 30px;
+	color: #FC7300;
+	margin-top: 50px;
+}
+.nav-area{
+	background-color: #EEEEEE;
+	height: 53px;
+}
+.navi_area{
+	height: 52px;
+}
+.dropdown {
+  &:hover {
+    > .dropdown-menu {
+      display: block;
+    }
+  }
+}
+.megamenu {
+  position: static;
+  .dropdown-menu{
+  border: none;
+  width: 100%;
+  }
+}
+.navi_area nav a{
+	color: #313131!important;
+	font-size: 12px;
+	padding-left: 20px!important;
+	letter-spacing: 1px;
+}
+.wish a i{
+	font-size: 17px;
+	border: 1px solid #FF6D28;
+	padding: 5px;
+	border-radius: 50px;
+	background-color: #fff;
+}
+.wish sup{
+	background-color:  #FF6D28;
+	font-size: 15px;
+	padding: 0px 5px 0px 5px;
+	color: #fff;
+	border-radius: 50px;
+	margin-left: -10px;
+}
+.deaprt-area{
+	background-color: #FF6D28;
+	height: 58px;
+	margin-top: -6px;
+	border-radius: 10px 10px 0px 0px;
+}
+.deaprt-area i{
+	font-size: 18px;
+}
+.deaprt-area a{
+	text-decoration: none;
+	color: #fff;
+	font-size: 12px;
+	letter-spacing: 1px;
+	line-height: 60px;
+	font-weight: bold;
+}
+#dropd{
+	float: right;
+	margin-top: 20px;
+	font-size: 12px;
+	padding: 1px 3px 1px 3px;
+	border:1px solid #fff;
+	border-radius: 50px;
+}
+.side-area{
+	height: 500px;
+	background-color: #EEEEEE;
+}
+.sidebar{
+	height: 500px;
+	background-color: #fff;
+	box-shadow: rgba(0, 0, 0, 0.05) 0px 1px 2px 0px;
+}
+.sidebar a{
+	display: block;
+	text-decoration: none;
+	color: #000;
+	padding-bottom: 12px;
+	padding-top: 12px;
+	border-bottom: 1px solid #EEEEEE;
+	font-weight: 500;
+}
+.sidebar a:hover{
+	color: #FF6D28;
+}
+.sidebar i{
+	float: right;
+	font-weight: 0px!important;
+	padding-top: 5px;
+}
+.slide-area{
+	height: 500px;
+}
+.offer-area h5{
+	border-bottom: 1px solid #DDDDDD;
+	padding-bottom: 7px;
+}
+.moni-card-area{
+	height: 450px;
+	width: 100%;
+}
+.moni-card-area .card1{
+	height: auto;
+	background-color: #EEEEEE;
+	width: 18%;
+	float: left;
+}
+.moni-card-area .card1:hover{
+	opacity: 0.7;
+	background-color: #fff;
+}
+
+.moni-card-area .card2{
+	height: auto;
+	background-color: #EEEEEE;
+	width: 18%;
+	float: left;
+	margin-left: 22px;
+}
+.moni-card-area .card2:hover{
+	opacity: 0.7;
+	background-color: #fff;
+}
+
+.moni-card-area .card3{
+	height: auto;
+	background-color: #EEEEEE;
+	width: 18%;
+	float: left;
+	margin-left: 22px;
+}
+.moni-card-area .card3:hover{
+	opacity: 0.7;
+	background-color: #fff;
+}
+.moni-card-area .card4{
+	height: auto;
+	background-color: #EEEEEE;
+	width: 19%;
+	float: left;
+	margin-left: 22px;
+}
+.moni-card-area .card4:hover{
+	opacity: 0.7;
+	background-color: #fff;
+}
+.moni-card-area .card5{
+	height: auto;
+	background-color: #EEEEEE;
+	width: 19%;
+	float: left;
+	margin-left: 22px;
+}
+.moni-card-area .card5:hover{
+	opacity: 0.7;
+	background-color: #fff;
+}
+
+#by:hover{
+	background-color: #000;
+	color: #fff;
+}
+#by{
+	text-align: center!important;
+	display: block;
+	box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
+	border-radius: 0px;
+	font-weight: 500;
+}
